@@ -1,5 +1,5 @@
 # Hail The BTR
-A mod for SPT 4.1.7+ that allows you to hail the BTR, have it stop, and board it.
+A mod for SPT 4.1.7/5.0.1 that allows you to hail the BTR, have it stop, and board it.
 
 > Still in development. Some features still need more in-game testing.
 
