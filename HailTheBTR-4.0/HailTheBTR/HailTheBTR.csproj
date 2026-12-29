@@ -1,0 +1,42 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+<PropertyGroup>
+  <TargetFramework>netstandard2.1</TargetFramework>
+  <LangVersion>latest</LangVersion>
+  <Nullable>enable</Nullable>
+		<GameDir>G:\SPT 4.1.7</GameDir>
+		<ManagedDir>$(GameDir)\EscapeFromTarkov_Data\Managed</ManagedDir>
+		<ModDir>G:\SPT 4.1.7 Mods\mods\Hail The BTR\BepInEx\plugins\HailTheBTR</ModDir>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Reference Include="0Harmony">
+		  <HintPath>G:\SPT 4.1.7\BepInEx\core\0Harmony.dll</HintPath>
+		</Reference>
+		<Reference Include="Assembly-CSharp" HintPath="$(ManagedDir)\Assembly-CSharp.dll" Private="false" />
+		<Reference Include="BepInEx" HintPath="$(GameDir)\BepInEx\core\BepInEx.dll" Private="false" />
+		<Reference Include="Comfort" HintPath="$(ManagedDir)\Comfort.dll" Private="false" />
+		<Reference Include="DissonanceVoip" HintPath="$(ManagedDir)\DissonanceVoip.dll" Private="false" />
+		<Reference Include="Sirenix.Serialization">
+		  <HintPath>G:\SPT 4.1.7\EscapeFromTarkov_Data\Managed\Sirenix.Serialization.dll</HintPath>
+		</Reference>
+		<Reference Include="Unity.TextMeshPro">
+		  <HintPath>G:\SPT 4.1.7\EscapeFromTarkov_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+		</Reference>
+		<Reference Include="UnityEngine" HintPath="$(ManagedDir)\UnityEngine.dll" Private="false" />
+		<Reference Include="UnityEngine.CoreModule" HintPath="$(ManagedDir)\UnityEngine.CoreModule.dll" Private="false" />
+		<Reference Include="UnityEngine.IMGUIModule">
+		  <HintPath>G:\SPT 4.1.7\EscapeFromTarkov_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+		</Reference>
+		<Reference Include="UnityEngine.InputLegacyModule" HintPath="$(ManagedDir)\UnityEngine.InputLegacyModule.dll" Private="false" />
+		<Reference Include="UnityEngine.PhysicsModule" HintPath="$(ManagedDir)\UnityEngine.PhysicsModule.dll" Private="false" />
+		<Reference Include="UnityEngine.TextRenderingModule">
+		  <HintPath>G:\SPT 4.1.7\EscapeFromTarkov_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+
+	<Target Name="CopyToMod" AfterTargets="Build">
+		<Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModDir)" />
+	</Target>
+
+</Project>
