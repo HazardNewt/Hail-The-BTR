@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <GameDir>G:\SPT 5.0.0</GameDir>
+    <BepInExDir>$(GameDir)\BepInEx</BepInExDir>
+    <ModDir>G:\SPT 5.0.0 Mods\mods\Hail The BTR\BepInEx\plugins\HailTheBTR</ModDir>
+  </PropertyGroup>
+	<ItemGroup>
+		<Reference Include="$(BepInExDir)\core\BepInEx.Core.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\core\BepInEx.Unity.IL2CPP.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\core\Il2CppInterop.Runtime.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\core\0Harmony.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\core\SemanticVersioning.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\plugins\sptushonka\SPTushonka.Reflection.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\interop\Assembly-CSharp.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\interop\Il2Cppmscorlib.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\interop\Comfort.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\interop\DissonanceVoip.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\interop\Sirenix.Serialization.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\interop\Unity.TextMeshPro.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\interop\UnityEngine.CoreModule.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\interop\UnityEngine.PhysicsModule.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\interop\UnityEngine.UI.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\interop\PlayerEnums.dll" Private="false" />
+		<Reference Include="$(BepInExDir)\interop\GlobalEvents.dll" Private="false" />
+	</ItemGroup>
+  <Target Name="CopyToMod" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ModDir)" />
+  </Target>
+</Project>

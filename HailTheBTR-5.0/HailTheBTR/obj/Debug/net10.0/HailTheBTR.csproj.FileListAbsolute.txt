@@ -1,0 +1,13 @@
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\obj\Debug\net10.0\HailTheBTR.csproj.AssemblyReference.cache
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\obj\Debug\net10.0\HailTheBTR.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\obj\Debug\net10.0\HailTheBTR.AssemblyInfoInputs.cache
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\obj\Debug\net10.0\HailTheBTR.AssemblyInfo.cs
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\obj\Debug\net10.0\HailTheBTR.csproj.CoreCompileInputs.cache
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\bin\Debug\net10.0\HailTheBTR.deps.json
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\bin\Debug\net10.0\HailTheBTR.dll
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\bin\Debug\net10.0\HailTheBTR.pdb
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\obj\Debug\net10.0\HailTheBTR.dll
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\obj\Debug\net10.0\refint\HailTheBTR.dll
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\obj\Debug\net10.0\HailTheBTR.pdb
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\obj\Debug\net10.0\ref\HailTheBTR.dll
+E:\Tarkov Modding\aProjects\CallToBTR\HailTheBTR-5.0\HailTheBTR\obj\Debug\net10.0\HailTheBTR.csproj.Up2Date

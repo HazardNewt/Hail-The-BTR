@@ -1,0 +1,17 @@
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\bin\Debug\netstandard2.1\CallToBTR.deps.json
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\bin\Debug\netstandard2.1\CallToBTR.dll
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\bin\Debug\netstandard2.1\CallToBTR.pdb
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\obj\Debug\netstandard2.1\CallToBTR.csproj.AssemblyReference.cache
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\obj\Debug\netstandard2.1\CallToBTR.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\obj\Debug\netstandard2.1\CallToBTR.AssemblyInfoInputs.cache
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\obj\Debug\netstandard2.1\CallToBTR.AssemblyInfo.cs
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\obj\Debug\netstandard2.1\CallToBTR.csproj.CoreCompileInputs.cache
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\obj\Debug\netstandard2.1\CallToBTR.dll
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\obj\Debug\netstandard2.1\CallToBTR.pdb
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\bin\Debug\netstandard2.1\UnityEngine.IMGUIModule.dll
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\bin\Debug\netstandard2.1\UnityEngine.TextRenderingModule.dll
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\obj\Debug\netstandard2.1\CallToBTR.csproj.Up2Date
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\bin\Debug\netstandard2.1\0Harmony.dll
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\bin\Debug\netstandard2.1\Sirenix.Serialization.dll
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\bin\Debug\netstandard2.1\0Harmony.xml
+E:\Tarkov Modding\aProjects\CallToBTR\CallToBTR\CallToBTR\bin\Debug\netstandard2.1\Unity.TextMeshPro.dll
