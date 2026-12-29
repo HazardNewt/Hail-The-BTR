@@ -28,3 +28,9 @@ A mod for SPT 4.1.7/5.0.1 that allows you to hail the BTR, have it stop, and boa
 |---|---|---|
 | Instant BTR spawn | `false` | Forces the BTR to spawn right after a raid begins. Requires setting before entering a raid. |
 | Regular stop seconds | `0` | Overrides the duration of regular BTR stops. `0` is the game's default. |
+
+### Footnote
+
+Going forward, I will no longer be vibe-coding with my mods. Most of it has felt rather empty and soulless, and it makes me somewhat ashamed to work on something when I barely understand its inner workings.
+
+It will likely take me a while to learn C#, so in the meantime, you're free to create forks, fix or develop the mods further, or even steal any of the ideas from them for your own mods. ;)
